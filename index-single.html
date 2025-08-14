@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkyTech Studio — дизайн та веброзробка</title>
+<meta name="description" content="SkyTech Studio: створюємо сучасні сайти, UI/UX дизайн, чат-боти та інтеграції. Прозорі ціни, офіційне співробітництво.">
+<style>
+
+:root{
+  --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --brand:#2563eb; --ring:#93c5fd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.container{max-width:1024px;margin:0 auto;padding:28px}
+.card{background:var(--card);border-radius:18px;box-shadow:0 10px 30px rgba(15,23,42,.08);padding:32px;margin:20px 0}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{height:40px}
+h1{font-size:32px;margin:8px 0 0 0}
+.subtitle{color:var(--muted);margin:6px 0 0 0}
+.section{margin-top:18px}
+.section h2{font-size:22px;margin:0 0 12px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.grid.services{grid-template-columns:repeat(4,1fr)}
+.service{border:1px solid #e2e8f0;border-radius:12px;padding:16px}
+.service b{display:block;margin-bottom:6px}
+.portfolio a{display:block;border:1px solid #e2e8f0;border-radius:12px;padding:12px;text-decoration:none;color:var(--ink);background:#fff}
+.portfolio a span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:12px 16px;border-radius:12px;margin-top:10px}
+small, .note{color:var(--muted)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.hero .left{max-width:680px}
+.hero .right{min-width:220px;text-align:right}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#eaf2ff;color:#1e40af;border-radius:999px;padding:6px 10px;font-weight:600}
+ul.clean{margin:8px 0 0 18px}
+footer{padding:12px 0 40px 0;color:var(--muted);text-align:center}
+input,textarea{width:100%;padding:12px;border:1px solid #e2e8f0;border-radius:10px;font:inherit}
+input:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(37,99,235,.12)}
+form button{padding:12px 16px;border-radius:10px;border:none;background:var(--brand);color:#fff;font-weight:600;cursor:pointer}
+@media (max-width:900px){
+ .grid,.grid.services{grid-template-columns:repeat(2,1fr)}
+ .contact{grid-template-columns:1fr}
+ .hero .right{text-align:left}
+}
+
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="card hero">
+      <div class="left">
+        <div class="logo">
+          <img src="data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 240 64&quot; aria-labelledby=&quot;title&quot;>   <title>SkyTech Studio</title>   <g fill=&quot;none&quot; stroke=&quot;#2563eb&quot; stroke-width=&quot;6&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;>     <path d=&quot;M32 46c-8 0-14-6-14-14s6-14 14-14c6 0 11 4 13 9 1-1 3-1 4-1 7 0 13 6 13 13s-6 13-13 13H32z&quot;/>     <path d=&quot;M60 40h-9&quot;/>   </g>   <text x=&quot;80&quot; y=&quot;44&quot; font-family=&quot;Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial&quot; font-size=&quot;28&quot; font-weight=&quot;700&quot; fill=&quot;#1f2937&quot;>SkyTech Studio</text> </svg>" alt="Логотип SkyTech Studio">
+          <h1>SkyTech Studio</h1>
+        </div>
+        <p class="subtitle">Створюємо сучасні сайти та IT-рішення для малого і середнього бізнесу</p>
+        <div class="badge" aria-label="Прозора співпраця">Прозора співпраця • Фіксація умов у договорі</div>
+        <a class="cta" href="#contacts">Зв’язатися</a>
+      </div>
+      <div class="right">
+        <small>Працюємо від 2021 • Україна / Туреччина</small>
+      </div>
+    </div>
+
+    <div class="card section">
+      <h2>Про нас</h2>
+      <p>Ми команда фахівців з дизайну та веброзробки. Понад 3 роки створюємо зручні та ефективні цифрові продукти: від лендінгів і корпоративних сайтів до невеликих вебзастосунків та чат-ботів. Працюємо офіційно, всі домовленості та вартість фіксуємо в листуванні або договорі.</p>
+    </div>
+
+    <div class="card section">
+      <h2>Послуги</h2>
+      <div class="grid services">
+        <div class="service">
+          <b>UI/UX дизайн</b>
+          Проєктування інтерфейсів, дизайн-системи, Figma-макети.
+        </div>
+        <div class="service">
+          <b>Розробка сайтів</b>
+          Лендінги, корпоративні сайти, інтернет‑магазини.
+        </div>
+        <div class="service">
+          <b>Айдентика та логотип</b>
+          Логотип, фірмові кольори, базовий гайдлайн.
+        </div>
+        <div class="service">
+          <b>Інтеграції та чат‑боти</b>
+          Оплати, CRM, Telegram‑боти, аналітика.
+        </div>
+      </div>
+      <p class="note">Технічна підтримка та оновлення: за домовленістю або за фіксованою ставкою щомісяця.</p>
+    </div>
+
+    <div class="card section">
+      <h2>Портфоліо (приклади стилю)</h2>
+      <div class="grid portfolio">
+        <a href="https://studiomcgee.com/" target="_blank" rel="noopener">
+          Studio McGee <span>інтер’єрний дизайн</span>
+        </a>
+        <a href="https://thereserve.com/" target="_blank" rel="noopener">
+          The Reserve <span>сайт ресторану</span>
+        </a>
+        <a href="https://www.rachelgulotta.com/" target="_blank" rel="noopener">
+          Rachel Gulotta <span>портфоліо фотографа</span>
+        </a>
+        <a href="https://rotor.studio/" target="_blank" rel="noopener">
+          Rotor Studio <span>студія розробки</span>
+        </a>
+      </div>
+      <p class="note">Посилання наведені як зразки стилю та якості, які ми беремо за орієнтир у роботі.</p>
+    </div>
+
+    <div class="card section" id="pricing">
+      <h2>Орієнтовні ціни</h2>
+      <ul class="clean">
+        <li>Лендінг (1–3 сторінки) — від <b>15 000 грн</b></li>
+        <li>Корпоративний сайт (5–10 сторінок) — від <b>25 000 грн</b></li>
+        <li>Інтернет‑магазин — від <b>40 000 грн</b></li>
+        <li>UI/UX дизайн (головна + внутрішні) — від <b>8 000 грн</b> + <b>2 000 грн</b>/сторінка</li>
+        <li>Логотип та базова айдентика — від <b>12 000 грн</b></li>
+        <li>Інтеграції (оплати, CRM тощо) — від <b>3 000 грн</b> за інтеграцію</li>
+        <li>Підтримка — від <b>2 000 грн/міс</b></li>
+      </ul>
+      <p class="note">Фінальна вартість залежить від складності, обсягу та термінів і узгоджується до старту робіт.</p>
+    </div>
+
+    <div class="card section" id="contacts">
+      <h2>Контакти</h2>
+      <div class="contact">
+        <div>
+          <p><b>Email:</b> <a href="mailto:im@skytechstudio.com">im@skytechstudio.com</a><br>
+          <b>Telegram:</b> <a href="https://t.me/skytechstudio" target="_blank" rel="noopener">@skytechstudio</a></p>
+          <p class="note">Можлива співпраця за договором. Реквізити надаємо за запитом.</p>
+        </div>
+        <form onsubmit="event.preventDefault();alert('Дякуємо! Ми зв’яжемося з вами протягом дня.');">
+          <input type="text" name="name" placeholder="Ім’я" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <textarea name="message" rows="4" placeholder="Повідомлення"></textarea>
+          <button type="submit">Надіслати</button>
+        </form>
+      </div>
+    </div>
+
+    <footer>© SkyTech Studio, 2025</footer>
+  </div>
+</body>
+</html>
